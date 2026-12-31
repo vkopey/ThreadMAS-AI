@@ -6,6 +6,9 @@ authors:
   - family-names: Kopei
     given-names: "V. B."
     affiliation: Ivano-Frankivsk National Technical University of Oil and Gas
+  - family-names: Proniuk
+    given-names: "I. V."
+    affiliation: Ivano-Frankivsk National Technical University of Oil and Gas
 version: 1.0.0
 license: GPL-3.0-only
 repository-code: "https://github.com/vkopey/ThreadMAS-AI"

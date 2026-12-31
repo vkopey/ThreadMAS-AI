@@ -149,4 +149,4 @@ python test_plm.py       сервери всіх ролей і правила, �
 Ліцензія [GPL-3.0](LICENSE), як у [ThreadMAS](https://github.com/vkopey/ThreadMAS) (папка `threadmas/`) і
 [TreadsKB](https://github.com/vkopey/TreadsKB) (`plm/kb/assertedFacts.csv`), на яких побудовано проєкт.
 
-Код, запуски й документацію підготував Claude Code (Claude Opus 5.6) за завданнями автора.
+Код, запуски й документацію підготував Claude Code (Claude Opus 5.6) за завданнями першого автора.
