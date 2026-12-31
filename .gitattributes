@@ -1,0 +1,6 @@
+* text=auto
+*.cmd text eol=crlf
+*.db binary
+# TreadsKB у кодуванні cp1251, без змін
+plm/kb/assertedFacts.csv -text
+plm/runs/** linguist-generated

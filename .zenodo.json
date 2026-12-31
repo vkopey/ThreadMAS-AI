@@ -1,0 +1,16 @@
+{
+  "title": "ThreadMAS-AI: a multi-agent PLM system for threaded connections of sucker rods",
+  "upload_type": "software",
+  "description": "<p>Чотири агенти на великій мовній моделі, побудовані за абстрактною моделлю 8.2 системи підтримки життєвого циклу виробу, проєктують різьбові з'єднання насосних штанг, які втратили зусилля згвинчування. Містить сервер MCP для геометрії (CadQuery) і напружень (Gmsh, CalculiX), середовище для агентів, описи агентів для Claude Code, бази даних 17 запусків і скрипти перевірки. Протоколи, частоти відмов і показник Q віртуальні.</p><p>Four large language model agents, built on the abstract model 8.2 of a product lifecycle management system, design sucker rod threaded connections that have lost their make-up preload. Includes an MCP server for geometry (CadQuery) and stresses (Gmsh, CalculiX), the agent environment, agent definitions for Claude Code, databases of 17 runs and verification scripts. Test reports, failure rates and the Q score are virtual.</p>",
+  "creators": [
+    {"name": "Kopei, V. B.", "affiliation": "Ivano-Frankivsk National Technical University of Oil and Gas"}
+  ],
+  "license": "gpl-3.0-only",
+  "language": "ukr",
+  "keywords": ["multi-agent system", "large language model", "product lifecycle management", "threaded connection", "sucker rod", "loss of preload", "finite element method", "knowledge base"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/vkopey/ThreadMAS", "relation": "isDerivedFrom", "resource_type": "software"},
+    {"identifier": "https://github.com/vkopey/TreadsKB", "relation": "isDerivedFrom", "resource_type": "dataset"},
+    {"identifier": "10.31471/1993-9965-2025-2(59)-101-114", "relation": "cites", "resource_type": "publication-article"}
+  ]
+}

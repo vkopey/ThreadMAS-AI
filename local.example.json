@@ -1,0 +1,6 @@
+{
+  "python": "C:/python38/python.exe",
+  "gmsh": "C:/gmsh-4.8.4-Windows64/gmsh.exe",
+  "ccx": "C:/calculix/bin/ccx.exe",
+  "cgx": "C:/calculix/bin/cgx.exe"
+}

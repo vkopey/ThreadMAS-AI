@@ -1,0 +1,14 @@
+# результати МСЕ: близько 15 МБ на розрахунок, відтворюються з розмірів
+/models/
+# шляхи цього комп'ютера
+/local.json
+/.claude/settings.local.json
+# службове
+__pycache__/
+*.pyc
+*.db-wal
+*.db-shm
+/plm/runs/current.txt
+# стаття публікується окремо; архів розпаковано в plm/old/rules2
+/zenodo/
+/plm/old/rules2.zip

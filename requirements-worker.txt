@@ -1,0 +1,5 @@
+# Python 3.8: геометрія і МСЕ (worker.py)
+cadquery==2.4.0
+pycalculix==1.1.4
+numpy==1.22.4
+matplotlib==3.5.0

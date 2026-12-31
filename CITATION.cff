@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Якщо ви використовуєте ці програми або дані, посилайтеся на них так."
+title: "ThreadMAS-AI: a multi-agent PLM system for threaded connections of sucker rods"
+type: software
+authors:
+  - family-names: Kopei
+    given-names: "V. B."
+    affiliation: Ivano-Frankivsk National Technical University of Oil and Gas
+version: 1.0.0
+license: GPL-3.0-only
+repository-code: "https://github.com/vkopey/ThreadMAS-AI"
+keywords:
+  - multi-agent system
+  - large language model
+  - product lifecycle management
+  - threaded connection
+  - sucker rod
+  - finite element method
+references:
+  - type: article
+    title: "Мультиагентна система автоматизованого проєктування різьбових з'єднань насосних штанг"
+    authors:
+      - family-names: Копей
+        given-names: "В. Б."
+      - family-names: Проців
+        given-names: "О. І."
+      - family-names: Пронюк
+        given-names: "І. В."
+      - family-names: Назаренко
+        given-names: "С. К."
+    journal: Науковий вісник ІФНТУНГ
+    year: 2025
+    issue: "2(59)"
+    start: 101
+    end: 114
+    doi: 10.31471/1993-9965-2025-2(59)-101-114
